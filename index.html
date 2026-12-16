@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>THE ART OF TRAVEL — Seoul 2027 | Private Journey</title>
+<meta name="description" content="2027 首爾家庭旅行私人電子手冊：五天市場、在地生活與 K-pop 朝聖。日期、航班、住宿暫定，TO BE CONFIRMED。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Playfair+Display:wght@400;500&family=Inter:wght@400;500;600&family=Noto+Serif+TC:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ivory:#F7F5F0; --white:#FFFFFF; --forest:#263A32; --charcoal:#282925;
+  --taupe:#A69B8C; --gold:#B49A70; --stone:#E9E5DC; --sage:#879184;
+  --serif:"Cormorant Garamond","Playfair Display","Noto Serif TC",serif;
+  --sans:"Inter","Helvetica Neue","Noto Sans TC",sans-serif;
+  --pad:80px; --max:1440px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:var(--ivory);color:var(--charcoal);font-family:var(--sans);font-size:16px;line-height:1.8;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+::selection{background:var(--forest);color:var(--ivory)}
+.wrap{max-width:var(--max);margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
+/* ── Top bar ── */
+.topbar{position:fixed;inset:0 0 auto 0;z-index:60;background:rgba(247,245,240,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--stone)}
+.topbar-in{max-width:var(--max);margin:0 auto;padding:0 var(--pad);height:64px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{font-family:var(--serif);font-size:20px;letter-spacing:.28em;color:var(--forest);text-decoration:none;white-space:nowrap}
+.brand small{display:block;font-family:var(--sans);font-size:9px;letter-spacing:.42em;color:var(--taupe);line-height:1.4}
+.topnav{display:flex;gap:26px;overflow-x:auto;scrollbar-width:none}
+.topnav::-webkit-scrollbar{display:none}
+.topnav a{font-size:12px;letter-spacing:.18em;text-decoration:none;color:var(--taupe);white-space:nowrap;padding:6px 0;border-bottom:1px solid transparent;transition:color .3s,border-color .3s}
+.topnav a:hover{color:var(--forest)}
+.topnav a.active{color:var(--forest);border-bottom-color:var(--gold)}
+/* ── Cover ── */
+.cover{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;color:#fff;overflow:hidden;background:var(--forest)}
+.cover-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 38%}
+.cover::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(38,58,50,.34) 0%,rgba(38,58,50,0) 34%,rgba(20,30,26,.18) 58%,rgba(20,30,26,.78) 100%)}
+.cover-in{position:relative;z-index:2;max-width:var(--max);margin:0 auto;width:100%;padding:120px var(--pad) 56px}
+.cover .kicker{font-size:12px;letter-spacing:.5em;color:rgba(255,255,255,.82);margin-bottom:22px}
+.cover h1{font-family:var(--serif);font-weight:400;font-size:88px;line-height:1.04;letter-spacing:.06em}
+.cover .dest{font-family:var(--serif);font-style:italic;font-size:44px;line-height:1.2;color:#EDE6D6;margin-top:10px}
+.cover .rule{width:72px;height:1px;background:var(--gold);margin:34px 0 26px}
+.cover-meta{display:flex;flex-wrap:wrap;gap:14px 44px;font-size:13px;letter-spacing:.22em;color:rgba(255,255,255,.9)}
+.cover-meta b{font-weight:500;color:#fff}
+.tbc{display:inline-block;border:1px solid rgba(255,255,255,.55);padding:2px 10px;font-size:10px;letter-spacing:.3em;border-radius:2px;vertical-align:2px;margin-left:8px}
+.cover-credit{position:absolute;right:var(--pad);bottom:18px;z-index:2;font-size:10px;letter-spacing:.14em;color:rgba(255,255,255,.55)}
+.scroll-hint{position:absolute;left:50%;bottom:96px;z-index:2;width:1px;height:52px;background:linear-gradient(180deg,transparent,rgba(255,255,255,.75));animation:drip 2.6s ease-in-out infinite}
+@keyframes drip{0%,100%{transform:scaleY(.55);opacity:.5}50%{transform:scaleY(1);opacity:1}}
+/* ── Sections ── */
+section{padding:96px 0}
+section.alt{background:var(--white)}
+section.forest{background:var(--forest);color:var(--ivory)}
+.eyebrow{font-size:11px;letter-spacing:.46em;color:var(--gold);margin-bottom:18px;display:flex;align-items:center;gap:16px}
+.eyebrow::after{content:"";height:1px;flex:0 0 56px;background:var(--gold);opacity:.6}
+h2{font-family:var(--serif);font-weight:400;font-size:52px;line-height:1.12;color:var(--forest);margin-bottom:14px}
+.forest h2{color:var(--ivory)}
+.lede{max-width:720px;color:#5b5a54;font-size:16px}
+.forest .lede{color:#C9CFC6}
+h3{font-family:var(--serif);font-weight:500;font-size:36px;line-height:1.25;color:var(--forest);margin:56px 0 18px}
+h3:first-of-type{margin-top:44px}
+.note{border-left:2px solid var(--gold);padding:6px 0 6px 20px;margin:28px 0;color:#5b5a54;max-width:820px}
+.note b{color:var(--forest)}
+/* contents */
+.toc{display:grid;grid-template-columns:repeat(3,1fr);gap:0 56px;margin-top:44px}
+.toc a{display:flex;gap:18px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--stone);text-decoration:none;transition:padding-left .3s}
+.toc a:hover{padding-left:8px}
+.toc .no{font-family:var(--serif);font-size:15px;color:var(--gold);letter-spacing:.1em}
+.toc .tt{font-family:"Noto Serif TC",serif;font-size:17px;color:var(--charcoal)}
+.toc .en{margin-left:auto;font-size:10px;letter-spacing:.24em;color:var(--taupe)}
+/* glance */
+.glance{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--stone);border-left:1px solid var(--stone);margin-top:48px;background:var(--white)}
+.glance article{border-right:1px solid var(--stone);border-bottom:1px solid var(--stone);padding:30px 24px 34px;transition:background .35s}
+.glance article:hover{background:var(--ivory)}
+.glance .d{font-family:var(--serif);font-size:15px;letter-spacing:.3em;color:var(--gold)}
+.glance .date{font-family:var(--serif);font-size:40px;line-height:1.1;color:var(--forest);margin:8px 0 14px}
+.glance h4{font-family:"Noto Serif TC",serif;font-weight:600;font-size:16px;line-height:1.55;margin-bottom:8px}
+.glance p{font-size:13px;line-height:1.7;color:var(--taupe)}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:32px}
+.fact{background:var(--white);border:1px solid var(--stone);border-radius:8px;padding:24px}
+.fact .k{font-size:11px;letter-spacing:.34em;color:var(--sage);margin-bottom:10px}
+.fact .v{font-family:"Noto Serif TC",serif;font-size:18px;line-height:1.6;color:var(--forest)}
+.fact .s{font-size:13px;color:var(--taupe);line-height:1.7;margin-top:6px}
+/* tables */
+.tblwrap{overflow-x:auto;margin:24px 0;border:1px solid var(--stone);border-radius:8px;background:var(--white)}
+table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.7;min-width:560px}
+th{font-size:11px;letter-spacing:.26em;font-weight:500;color:var(--sage);text-align:left;padding:16px 20px;border-bottom:1px solid var(--stone);background:var(--ivory);white-space:nowrap}
+td{padding:16px 20px;border-bottom:1px solid var(--stone);vertical-align:top}
+tr:last-child td{border-bottom:none}
+td.num,th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+tr.total td{background:var(--ivory);font-weight:600;color:var(--forest)}
+/* weather */
+.wx{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:40px}
+.wx .card{background:var(--white);border:1px solid var(--stone);border-radius:8px;padding:30px 24px;text-align:center}
+.wx .big{font-family:var(--serif);font-size:42px;color:var(--forest);line-height:1.1}
+.wx .lab{font-size:12px;letter-spacing:.3em;color:var(--taupe);margin-top:8px}
+/* apps */
+.apps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
+.app{background:var(--white);border:1px solid var(--stone);border-radius:8px;padding:26px}
+.app .role{font-size:11px;letter-spacing:.3em;color:var(--gold)}
+.app h4{font-family:var(--serif);font-size:26px;font-weight:500;color:var(--forest);margin:6px 0 4px}
+.app p{font-size:14px;color:#5b5a54;line-height:1.75}
+/* day chapters */
+.day-head{display:grid;grid-template-columns:1.15fr .85fr;gap:64px;align-items:end}
+.day-no{font-family:var(--serif);font-size:120px;line-height:.95;color:transparent;-webkit-text-stroke:1px var(--gold);opacity:.85}
+.day-head h2{margin-top:6px}
+.route{margin-top:26px;font-size:13px;letter-spacing:.06em;color:var(--taupe);line-height:2}
+.route b{color:var(--forest);font-weight:500}
+figure.ph{position:relative;overflow:hidden;border-radius:4px;background:linear-gradient(150deg,var(--forest),#3d574c 55%,var(--sage))}
+figure.ph img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3;transition:transform 1.2s cubic-bezier(.2,.6,.2,1)}
+figure.ph:hover img{transform:scale(1.04)}
+figure.ph figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 20px 14px;background:linear-gradient(180deg,transparent,rgba(20,30,26,.72));color:#fff;font-size:12px;letter-spacing:.16em}
+figure.ph figcaption small{display:block;color:rgba(255,255,255,.62);font-size:10px;letter-spacing:.1em;margin-top:2px}
+.ph-panel{aspect-ratio:4/3;display:flex;flex-direction:column;justify-content:flex-end;padding:28px;color:var(--ivory);background:linear-gradient(155deg,#2e463b,var(--forest) 52%,#1d2c25);border-radius:4px;position:relative;overflow:hidden}
+.ph-panel::before{content:"";position:absolute;inset:14px;border:1px solid rgba(180,154,112,.45);pointer-events:none}
+.ph-panel .kr{font-family:var(--serif);font-style:italic;font-size:15px;letter-spacing:.34em;color:var(--gold)}
+.ph-panel .nm{font-family:"Noto Serif TC",serif;font-size:30px;line-height:1.35;margin-top:8px}
+.ph-panel .sub{font-size:12px;letter-spacing:.2em;color:#C9CFC6;margin-top:6px}
+/* timeline */
+.timeline{margin-top:56px;position:relative}
+.timeline::before{content:"";position:absolute;left:118px;top:8px;bottom:8px;width:1px;background:var(--stone)}
+.tl{display:grid;grid-template-columns:96px 44px 1fr;gap:0;padding:20px 0;border-bottom:1px solid var(--stone)}
+.tl:last-child{border-bottom:none}
+.tl .time{font-family:var(--sans);font-size:14px;font-weight:600;letter-spacing:.04em;color:var(--forest);text-align:right;padding-top:3px;font-variant-numeric:tabular-nums}
+.tl .dot{position:relative}
+.tl .dot::before{content:"";position:absolute;left:50%;top:10px;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:var(--ivory);border:1.5px solid var(--gold)}
+.alt .tl .dot::before{background:var(--white)}
+.tl .body{max-width:860px}
+.tl .body p{color:#45443f}
+.tl .body p+p{margin-top:8px}
+.tl .warn{margin-top:12px;background:var(--white);border:1px solid var(--stone);border-left:2px solid var(--gold);border-radius:4px;padding:14px 18px;font-size:14px;color:#5b5a54;line-height:1.75}
+.alt .tl .warn{background:var(--ivory)}
+.tl .warn b{color:var(--forest);letter-spacing:.2em;font-size:11px;display:block;margin-bottom:4px}
+/* nav links */
+.navgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:32px}
+.place{background:var(--white);border:1px solid var(--stone);border-radius:8px;padding:22px;display:flex;flex-direction:column;gap:14px}
+.alt .place{background:var(--ivory)}
+.place .pn{font-family:"Noto Serif TC",serif;font-size:19px;font-weight:600;color:var(--forest)}
+.place .pa{font-size:13px;color:var(--taupe);line-height:1.7}
+.btnrow{display:flex;gap:12px;flex-wrap:wrap;margin-top:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:48px;padding:0 20px;border:1px solid var(--forest);border-radius:4px;font-size:12px;letter-spacing:.18em;text-decoration:none;color:var(--forest);background:transparent;transition:background .3s,color .3s;cursor:pointer;font-family:var(--sans)}
+.btn:hover{background:var(--forest);color:#fff}
+.btn.solid{background:var(--forest);color:#fff}
+.btn.solid:hover{background:#1d2c25}
+/* checklist */
+.checks{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:16px}
+.check-progress{font-size:12px;letter-spacing:.26em;color:var(--taupe);margin:10px 0 18px}
+.check-progress b{color:var(--forest);font-family:var(--serif);font-size:20px;letter-spacing:0}
+label.chk{display:flex;gap:14px;align-items:flex-start;padding:13px 4px;border-bottom:1px solid var(--stone);cursor:pointer;font-size:15px;line-height:1.65}
+label.chk input{appearance:none;width:20px;height:20px;flex:0 0 20px;margin-top:4px;border:1px solid var(--taupe);border-radius:3px;background:var(--white);cursor:pointer;position:relative;transition:background .25s,border-color .25s}
+label.chk input:checked{background:var(--forest);border-color:var(--forest)}
+label.chk input:checked::after{content:"";position:absolute;left:6px;top:2px;width:5px;height:10px;border:solid #fff;border-width:0 1.5px 1.5px 0;transform:rotate(45deg)}
+label.chk input:checked+span{color:var(--taupe);text-decoration:line-through;text-decoration-color:var(--gold)}
+/* expenses */
+.exp input{width:100%;min-width:84px;height:42px;border:1px solid var(--stone);border-radius:4px;background:var(--ivory);padding:0 12px;font-family:var(--sans);font-size:15px;color:var(--charcoal);text-align:right;font-variant-numeric:tabular-nums}
+.exp input:focus{outline:1px solid var(--gold);border-color:var(--gold)}
+.exp td.sub{font-weight:600;color:var(--forest);white-space:nowrap}
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:44px}
+.credits{margin-top:36px;font-size:12px;line-height:2;color:var(--taupe);columns:2;column-gap:56px}
+.credits b{color:var(--sage);letter-spacing:.26em;font-size:11px}
+/* footer / bottom nav / totop */
+footer{background:var(--forest);color:#C9CFC6;padding:72px 0 130px;text-align:center}
+footer .fbrand{font-family:var(--serif);font-size:30px;letter-spacing:.3em;color:var(--ivory)}
+footer .fsub{font-size:11px;letter-spacing:.42em;color:var(--gold);margin:14px 0 26px}
+footer p{font-size:13px;line-height:2}
+.bottomnav{position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(247,245,240,.94);backdrop-filter:blur(14px);border-top:1px solid var(--stone);padding-bottom:env(safe-area-inset-bottom)}
+.bottomnav-in{display:flex;max-width:760px;margin:0 auto}
+.bottomnav a{flex:1;text-align:center;padding:12px 2px 10px;text-decoration:none;font-size:10px;letter-spacing:.14em;color:var(--taupe)}
+.bottomnav a svg{display:block;margin:0 auto 4px}
+.bottomnav a.active{color:var(--forest)}
+#toTop{position:fixed;right:22px;bottom:calc(92px + env(safe-area-inset-bottom));z-index:61;width:48px;height:48px;border-radius:50%;border:1px solid var(--forest);background:var(--ivory);color:var(--forest);cursor:pointer;opacity:0;pointer-events:none;transition:opacity .35s;display:flex;align-items:center;justify-content:center}
+#toTop.show{opacity:1;pointer-events:auto}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.6,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.scroll-hint{animation:none}}
+@media (max-width:1024px){
+  :root{--pad:36px}
+  .glance{grid-template-columns:repeat(2,1fr)}
+  .toc{grid-template-columns:repeat(2,1fr)}
+  .apps,.facts{grid-template-columns:repeat(2,1fr)}
+  .wx{grid-template-columns:repeat(2,1fr)}
+  .gallery{grid-template-columns:repeat(2,1fr)}
+  .day-head{grid-template-columns:1fr;gap:36px}
+  .checks{grid-template-columns:1fr;gap:8px}
+}
+@media (max-width:640px){
+  :root{--pad:20px}
+  body{font-size:15px}
+  section{padding:56px 0}
+  .topbar-in{height:56px}
+  .brand{font-size:16px}
+  .topnav{display:none}
+  .cover-in{padding:110px 20px 48px}
+  .cover h1{font-size:52px}
+  .cover .dest{font-size:30px}
+  .cover-credit{right:20px}
+  h2{font-size:34px}
+  h3{font-size:28px;margin-top:40px}
+  .toc{grid-template-columns:1fr}
+  .glance{grid-template-columns:1fr}
+  .facts,.apps{grid-template-columns:1fr}
+  .navgrid{grid-template-columns:1fr}
+  .day-no{font-size:84px}
+  .timeline::before{left:74px}
+  .tl{grid-template-columns:56px 36px 1fr;padding:16px 0}
+  .tl .time{font-size:12.5px}
+  .credits{columns:1}
+  .gallery{gap:14px}
+  table{font-size:14px}
+  th,td{padding:13px 14px}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="#cover">THE ART OF TRAVEL<small>SEOUL · PRIVATE JOURNEY</small></a>
+    <nav class="topnav" id="topNav">
+      <a href="#overview">總覽</a><a href="#before">出發前</a><a href="#weather">天氣</a><a href="#apps">APP</a>
+      <a href="#day1">DAY 01</a><a href="#day2">DAY 02</a><a href="#day3">DAY 03</a><a href="#day4">DAY 04</a><a href="#day5">DAY 05</a>
+      <a href="#budget">預算</a><a href="#checklist">清單</a><a href="#gallery">照片牆</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ══════════ COVER ══════════ -->
+<div class="cover" id="cover">
+  <img class="cover-img" src="https://commons.wikimedia.org/wiki/Special:FilePath/Seoul_Skyline_Night_2018.jpg?width=2000" alt="首爾漢江夜景" onerror="this.remove()">
+  <div class="scroll-hint" aria-hidden="true"></div>
+  <div class="cover-in">
+    <p class="kicker">TRAVEL COLLECTION &nbsp;·&nbsp; PRIVATE JOURNEY</p>
+    <h1>THE ART<br>OF TRAVEL</h1>
+    <p class="dest">Seoul — 首爾</p>
+    <div class="rule"></div>
+    <div class="cover-meta">
+      <span><b>2027 / 08 / 23 — 08 / 27</b><span class="tbc">TO BE CONFIRMED</span></span>
+      <span>五天四夜 · 一家三口</span>
+      <span>在地市場 · 全程地鐵公車</span>
+    </div>
+  </div>
+  <p class="cover-credit">漢江夜景 · Sunyu Kim / Wikimedia Commons (CC0)</p>
+</div>
+
+<!-- ══════════ CONTENTS + OVERVIEW ══════════ -->
+<section id="overview">
+  <div class="wrap">
+    <p class="eyebrow reveal">CONTENTS — 目錄</p>
+    <h2 class="reveal">一本手冊，<br>走完首爾的日常。</h2>
+    <p class="lede reveal">在地 Local · 市場與路邊攤 · 全程地鐵公車 · 高 CP 值。這不是觀光客的行程表，是一家人走進首爾人真正生活的地方——市場、湯飯、巷弄，與一場 K-pop 朝聖。</p>
+    <div class="note reveal"><b>先講清楚</b>　日期、航班、住宿都還沒訂，全部標「暫定／待定」，確認後更新。價格是目前查得的行情，不是 2027 年確定價格，出發前複查。不知道、沒查證的不亂寫，寧可標待定。預算先抓一家三口 <b>NT$58,000～68,000</b>（估算，待定）。</div>
+    <nav class="toc reveal">
+      <a href="#overview"><span class="no">01</span><span class="tt">行程總覽</span><span class="en">AT A GLANCE</span></a>
+      <a href="#before"><span class="no">02</span><span class="tt">出發前須知</span><span class="en">BEFORE YOU GO</span></a>
+      <a href="#weather"><span class="no">03</span><span class="tt">天氣與穿搭</span><span class="en">WEATHER</span></a>
+      <a href="#apps"><span class="no">04</span><span class="tt">下載 App</span><span class="en">APPS</span></a>
+      <a href="#day1"><span class="no">05</span><span class="tt">DAY 01 抵達 · 廣藏市場</span><span class="en">ARRIVAL</span></a>
+      <a href="#day2"><span class="no">06</span><span class="tt">DAY 02 DMZ · 京東市場 · 明洞</span><span class="en">DMZ</span></a>
+      <a href="#day3"><span class="no">07</span><span class="tt">DAY 03 西村 · 通仁市場 · 博物館</span><span class="en">SEOCHON</span></a>
+      <a href="#day4"><span class="no">08</span><span class="tt">DAY 04 K-pop 朝聖日</span><span class="en">K-POP</span></a>
+      <a href="#day5"><span class="no">09</span><span class="tt">DAY 05 南大門 · 回家</span><span class="en">DEPARTURE</span></a>
+      <a href="#budget"><span class="no">10</span><span class="tt">預算</span><span class="en">BUDGET</span></a>
+      <a href="#checklist"><span class="no">11</span><span class="tt">清單與實用資訊</span><span class="en">CHECKLISTS</span></a>
+      <a href="#gallery"><span class="no">12</span><span class="tt">照片牆</span><span class="en">GALLERY</span></a>
+    </nav>
+
+    <h3 class="reveal">五天，一眼看完</h3>
+    <div class="glance reveal">
+      <article><p class="d">DAY 01 · MON</p><p class="date">8/23</p><h4>抵達 · 廣藏市場 · 東大門</h4><p>廣藏小吃、孔陵一隻雞</p></article>
+      <article><p class="d">DAY 02 · TUE</p><p class="date">8/24</p><h4>父子 DMZ · 京東市場 · 明洞</h4><p>刀削麵／冷麵、龍鬚糖</p></article>
+      <article><p class="d">DAY 03 · WED</p><p class="date">8/25</p><h4>西村 · 通仁市場 · 博物館</h4><p>銅錢便當、鍾路湯飯</p></article>
+      <article><p class="d">DAY 04 · THU</p><p class="date">8/26</p><h4>K-pop 朝聖 · 望遠 · 弘大</h4><p>馬鈴薯排骨湯、望遠市場</p></article>
+      <article><p class="d">DAY 05 · FRI</p><p class="date">8/27</p><h4>南大門 · 貴賓室 · 回家</h4><p>刀削麵、蔬菜糖餅</p></article>
+    </div>
+    <div class="facts reveal">
+      <div class="fact"><p class="k">FLIGHTS — 航班（暫定，未訂）</p><p class="v">長榮 BR170 桃園 07:05 → 仁川 10:30<br>長榮 BR159 仁川 19:45 → 桃園 21:40</p><p class="s">2027 年班表待定 · TO BE CONFIRMED</p></div>
+      <div class="fact"><p class="k">STAY — 住宿（待定）</p><p class="v">鍾路五街／東大門三人房</p><p class="s">尚未訂房 · TO BE CONFIRMED</p></div>
+      <div class="fact"><p class="k">PARTY — 旅客</p><p class="v">一家三口：大人 ×2 ＋ 兒子 16 歲</p><p class="s">預算估算 NT$58,000～68,000（待定）</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ BEFORE YOU GO ══════════ -->
+<section class="alt" id="before">
+  <div class="wrap">
+    <p class="eyebrow reveal">BEFORE YOU GO — 出發前須知</p>
+    <h2 class="reveal">出發前，<br>把小事辦好。</h2>
+
+    <h3 class="reveal">交通卡，去哪裡買</h3>
+    <div class="tblwrap reveal"><table>
+      <tr><th>誰</th><th>買什麼</th><th>在哪裡買</th><th class="num">多少錢</th></tr>
+      <tr><td>大人 ×2</td><td><b>氣候同行卡 5 日券</b></td><td>首爾站地鐵大廳黑色新型售票機（買卡＋儲值一次完成），或 1～8 號線顧客服務中心現金買</td><td class="num">₩15,000（約 NT$375）<br>＋卡費 ₩3,000（約 NT$75）</td></tr>
+      <tr><td>兒子 16 歲</td><td><b>T-money 儲值卡</b></td><td>首爾站內 CU 或 GS25，買時請店員登記生日（帶護照）</td><td class="num">先儲 ₩20,000（約 NT$500）<br>每趟 ₩900（約 NT$23）</td></tr>
+    </table></div>
+    <p class="lede reveal">大人卡首爾地鐵＋市區公車坐到飽，週五 AREX 普通車也能用。兒子沒登記生日會扣大人價 ₩1,550（約 NT$39），買卡當下就登記；餘額可退（手續費待定）。AREX 直達車三人另外買票，兩種卡都不能用。</p>
+
+    <h3 class="reveal">匯率，記一個公式就好</h3>
+    <p class="lede reveal"><b>₩1,000 ≈ NT$25</b>　韓元去掉三個零 × 25。匯率會變，出發前更新。</p>
+    <div class="tblwrap reveal"><table>
+      <tr><th>韓元</th><th class="num">約台幣</th><th>韓元</th><th class="num">約台幣</th></tr>
+      <tr><td>₩1,000</td><td class="num">NT$25</td><td>₩10,000</td><td class="num">NT$250</td></tr>
+      <tr><td>₩5,000</td><td class="num">NT$125</td><td>₩30,000</td><td class="num">NT$750</td></tr>
+      <tr><td>₩7,000</td><td class="num">NT$175</td><td>₩50,000</td><td class="num">NT$1,250</td></tr>
+      <tr><td>₩15,000</td><td class="num">NT$375</td><td>₩100,000</td><td class="num">NT$2,500</td></tr>
+    </table></div>
+
+    <h3 class="reveal">退稅</h3>
+    <p class="lede reveal">有 Tax Free 標誌的店單筆達門檻（目前約 ₩15,000（約 NT$375），待定出發前查）可退稅，結帳出示護照。有些店現場扣稅，有些到機場退稅機台，保留收據。專輯、手燈、Wacky Willy 都記得退稅。</p>
+
+    <h3 class="reveal">實用資訊</h3>
+    <div class="tblwrap reveal"><table>
+      <tr><th>項目</th><th>說明</th></tr>
+      <tr><td>時差</td><td>韓國比台灣快 1 小時</td></tr>
+      <tr><td>插座</td><td>220V 圓孔（C/F 型），帶轉接頭；充電器先看 110～240V 標籤</td></tr>
+      <tr><td>網路</td><td>SIM／eSIM 方案待定，出發前再選</td></tr>
+      <tr><td>緊急</td><td><b>報警 112 · 消防救護 119 · 旅遊諮詢 1330</b>（中文服務）</td></tr>
+      <tr><td>護照遺失</td><td>先報警拿證明，再聯絡台北駐韓國代表處（電話出發前存手機）</td></tr>
+      <tr><td>JCB 貴賓室</td><td>仁川 T1 出境區 4 樓 Matina／Sky Hub，實體卡＋登機證；卡別次數待定</td></tr>
+    </table></div>
+  </div>
+</section>
+
+<!-- ══════════ WEATHER ══════════ -->
+<section id="weather">
+  <div class="wrap">
+    <p class="eyebrow reveal">WEATHER &amp; OUTFIT — 天氣與穿搭</p>
+    <h2 class="reveal">八月下旬的首爾，<br>悶熱而明亮。</h2>
+    <div class="note reveal"><b>先講清楚</b>　2027 年 8 月即時天氣現在無法預報，以下是首爾 8 月下旬氣候平均。即時預報待定，出發前一週查完更新。</div>
+    <div class="wx reveal">
+      <div class="card"><p class="big">29–31°C</p><p class="lab">白天高溫</p></div>
+      <div class="card"><p class="big">22–24°C</p><p class="lab">夜間低溫</p></div>
+      <div class="card"><p class="big">偏高</p><p class="lab">濕度悶熱</p></div>
+      <div class="card"><p class="big">陣雨</p><p class="lab">雨季尾聲</p></div>
+    </div>
+    <p class="reveal" style="margin-top:26px;display:flex;gap:12px;flex-wrap:wrap">
+      <a class="btn" href="https://www.weather.go.kr" target="_blank" rel="noopener">韓國氣象廳 ↗</a>
+      <a class="btn" href="https://www.google.com/search?q=Seoul+weather" target="_blank" rel="noopener">Google 首爾天氣 ↗</a>
+    </p>
+    <div class="tblwrap reveal"><table>
+      <tr><th>誰</th><th>這樣穿</th></tr>
+      <tr><td>大人</td><td>透氣短袖＋薄長褲／裙子、好走運動鞋、遮陽帽；薄外套擋地鐵與機上冷氣</td></tr>
+      <tr><td>兒子 16 歲</td><td>短袖 T 恤（Wacky Willy 現買現穿）、短褲／薄長褲、防滑運動鞋、遮陽帽</td></tr>
+      <tr><td>市場日</td><td>鞋好走不怕髒，包包斜背，帶小鈔零錢</td></tr>
+      <tr><td>下雨</td><td>折疊傘＋輕便雨衣，不怕濕的鞋，襪子多帶一雙</td></tr>
+    </table></div>
+    <p class="lede reveal">每日提示：週二 DMZ 防滑鞋＋帽子；週四漢南洞坡道，鞋好走優先；週五薄外套，貴賓室與機上冷氣強。</p>
+  </div>
+</section>
+
+<!-- ══════════ APPS ══════════ -->
+<section class="alt" id="apps">
+  <div class="wrap">
+    <p class="eyebrow reveal">APPS — 出發前下載</p>
+    <h2 class="reveal">導航，<br>用在地人的方式。</h2>
+    <div class="note reveal"><b>導航怎麼用</b>　韓國 Google 地圖目前不能步行／開車導航，只能找地點、看評論與大眾運輸路線（2027 年出發前再確認）。所以每個地點主連結用 <b>Naver Map</b>，點下去直接導航；Google 連結備用看評論。不用掃碼，點連結就好。</div>
+    <div class="apps reveal">
+      <div class="app"><p class="role">主導航</p><h4>Naver Map</h4><p>地鐵公車＋步行導航，英文介面</p></div>
+      <div class="app"><p class="role">備用導航</p><h4>KakaoMap</h4><p>公車到站資訊準</p></div>
+      <div class="app"><p class="role">翻譯</p><h4>Papago</h4><p>拍照翻菜單、語音翻譯</p></div>
+      <div class="app"><p class="role">叫車備用</p><h4>Kakao T</h4><p>計程車，用不到最好</p></div>
+      <div class="app"><p class="role">景點資訊</p><h4>Visit Seoul</h4><p>活動與優惠</p></div>
+      <div class="app"><p class="role">換算</p><h4>匯率 App</h4><p>搜尋「匯率」選評價高的</p></div>
+    </div>
+    <p class="lede reveal" style="margin-top:28px">iPhone 用 App Store、Android 用 Google Play 搜尋名稱下載。出發前先打開 Naver Map 試搜飯店附近，熟悉介面。</p>
+  </div>
+</section>
+
+<section id="day1"><div class="wrap">
+<div class="day-head reveal"><div><p class="day-no">01</p><p class="eyebrow">DAY 01 — 2027.08.23 MON</p><h2>抵達 · 廣藏市場 · 東大門</h2><p class="route"><b>今日路線</b><br>仁川機場 → AREX 直達車 → 首爾站 → 1 號線 4 站 → 鍾路五街 → 廣藏市場 → 東大門</p></div><figure class="ph reveal"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gwangjang_Market%2C_Seoul_01.jpg?width=1400" alt="廣藏市場" loading="lazy" onerror="this.closest('figure').outerHTML='<div class=&quot;ph-panel reveal in&quot;><p class=&quot;kr&quot;>SEOUL</p><p class=&quot;nm&quot;>廣藏市場</p><p class=&quot;sub&quot;>照片待補 — TO BE CONFIRMED</p></div>'"><figcaption>廣藏市場<small>Bgag / Wikimedia Commons (CC0)</small></figcaption></figure></div>
+<div class="timeline reveal"><div class="tl"><p class="time">07:05</p><div class="dot"></div><div class="body"><p>長榮 BR170 桃園起飛，10:30 抵達仁川第一航廈 T1</p></div></div><div class="tl"><p class="time">10:30～11:20</p><div class="dot"></div><div class="body"><p>入境、領行李，跟著 AREX 機場鐵路指標走</p></div></div><div class="tl"><p class="time">11:30</p><div class="dot"></div><div class="body"><p>左右搭 AREX 直達車（對號座，約 43 分鐘）到首爾站，三個人另外買票</p></div></div><div class="tl"><p class="time">12:20</p><div class="dot"></div><div class="body"><p>到首爾站買交通卡，明確地點：跟著地鐵 1 號線／4 號線指標走到地鐵大廳，找黑色新型售票機買大人氣候同行卡並儲值 5 日券，或到 1～8 號線顧客服務中心用現金買</p><p>兒子 T-money 在首爾站內的 CU 或 GS25 便利商店買，買的時候請店員登記生日（帶護照給他看），先儲 ₩20,000（約 NT$500）</p></div></div><div class="tl"><p class="time">12:35</p><div class="dot"></div><div class="body"><p>首爾站搭地鐵 1 號線往清涼里方向，4 站到鍾路五街站，去飯店寄放行李</p></div></div><div class="tl"><p class="time">13:15</p><div class="dot"></div><div class="body"><p>走路約 5 分鐘到廣藏市場吃午餐：順熙家綠豆煎餅 ₩6,000（約 NT$150）、母女紫菜包飯的麻藥飯捲、故鄉刀削麵 ₩7,000（約 NT$175）左右，三個人分著吃，每人約 ₩12,000（約 NT$300）</p><div class="warn"><b>注意 — NOTE</b>廣藏市場十字路口正中間的攤位最貴，往巷子裡走價格比較實在，點餐前先看價目表</div></div></div><div class="tl"><p class="time">15:00</p><div class="dot"></div><div class="body"><p>清溪川散步，往東大門方向慢慢走</p></div></div><div class="tl"><p class="time">16:00</p><div class="dot"></div><div class="body"><p>東大門批發街和在地小店逛逛，不用買貴的，看看批發市場怎麼運作</p></div></div><div class="tl"><p class="time">18:30</p><div class="dot"></div><div class="body"><p>晚餐孔陵一隻雞（鍾路五街站步行約 5 分鐘）：一隻雞約 ₩30,000（約 NT$750）三個人分，雞肉吃完加刀削麵或海苔雞蛋粥，湯頭清甜不辣</p></div></div><div class="tl"><p class="time">20:30</p><div class="dot"></div><div class="body"><p>回飯店休息，第一天不要排太滿</p><div class="warn"><b>注意 — NOTE</b>昌德宮、昌慶宮、德壽宮、戰爭紀念館週一休館，所以週一不排古宮</div></div></div></div>
+<h3 class="reveal">點連結，直接導航</h3>
+<p class="lede reveal">主連結 Naver Map 直接導航；VIEW LOCATION 為 Google Maps 查詢（韓國 Google 不能步行／開車導航，備用看評論）。</p>
+<div class="navgrid reveal"><div class="place"><p class="pn">廣藏市場</p><div class="btnrow"><a class="btn solid" href="https://map.naver.com/p/search/%EA%B4%91%EC%9E%A5%EC%8B%9C%EC%9E%A5" target="_blank" rel="noopener">NAVER 導航 ↗</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=%EA%B4%91%EC%9E%A5%EC%8B%9C%EC%9E%A5%20Seoul" target="_blank" rel="noopener">VIEW LOCATION ↗</a></div></div><div class="place"><p class="pn">孔陵一隻雞</p><div class="btnrow"><a class="btn solid" href="https://map.naver.com/p/search/%EA%B3%B5%EB%A6%89%EB%8B%AD%ED%95%9C%EB%A7%88%EB%A6%AC%20%EC%A2%85%EB%A1%9C" target="_blank" rel="noopener">NAVER 導航 ↗</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=%EA%B3%B5%EB%A6%89%EB%8B%AD%ED%95%9C%EB%A7%88%EB%A6%AC%20%EC%A2%85%EB%A1%9C%20Seoul" target="_blank" rel="noopener">VIEW LOCATION ↗</a></div></div><div class="place"><p class="pn">東大門市場</p><div class="btnrow"><a class="btn solid" href="https://map.naver.com/p/search/%EB%8F%99%EB%8C%80%EB%AC%B8%EC%8B%9C%EC%9E%A5" target="_blank" rel="noopener">NAVER 導航 ↗</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=%EB%8F%99%EB%8C%80%EB%AC%B8%EC%8B%9C%EC%9E%A5%20Seoul" target="_blank" rel="noopener">VIEW LOCATION ↗</a></div></div><div class="place"><p class="pn">鍾路五街站</p><div class="btnrow"><a class="btn solid" href="https://map.naver.com/p/search/%EC%A2%85%EB%A1%9C5%EA%B0%80%EC%97%AD" target="_blank" rel="noopener">NAVER 導航 ↗</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=%EC%A2%85%EB%A1%9C5%EA%B0%80%EC%97%AD%20Seoul" target="_blank" rel="noopener">VIEW LOCATION ↗</a></div></div></div>
+</div></section>
+<section class="alt" id="day2"><div class="wrap">
+<div class="day-head reveal"><div><p class="day-no">02</p><p class="eyebrow">DAY 02 — 2027.08.24 TUE</p><h2>DMZ · 京東市場 · 明洞</h2><p class="route"><b>今日路線</b><br>父子：鍾路五街 → 1 號線 3 站 → 市廳 → DMZ｜媽媽：鍾路五街 → 1 號線 3 站 → 祭基洞 → 京東市場 → 市廳會合 → 明洞</p></div><figure class="ph reveal"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Crowd_at_Myeongdong%2C_Seoul.jpg?width=1400" alt="明洞 — 龍鬚糖小哥在 Noon Square 前" loading="lazy" onerror="this.closest('figure').outerHTML='<div class=&quot;ph-panel reveal in&quot;><p class=&quot;kr&quot;>SEOUL</p><p class=&quot;nm&quot;>明洞 — 龍鬚糖小哥在 Noon Square 前</p><p class=&quot;sub&quot;>照片待補 — TO BE CONFIRMED</p></div>'"><figcaption>明洞 — 龍鬚糖小哥在 Noon Square 前<small>ProjectManhattan / Wikimedia Commons</small></figcaption></figure></div>
+<div class="timeline reveal"><div class="tl"><p class="time">06:40</p><div class="dot"></div><div class="body"><p>父子從飯店出發，鍾路五街站搭 1 號線往仁川方向，3 站到市廳站</p></div></div><div class="tl"><p class="time">07:25</p><div class="dot"></div><div class="body"><p>市廳站 6 號出口集合，KKday DMZ 行程，護照一定要帶，穿防滑運動鞋</p><p>你睡到 09:30，慢慢出門</p></div></div><div class="tl"><p class="time">10:00</p><div class="dot"></div><div class="body"><p>鍾路五街站搭 1 號線往清涼里方向，3 站到祭基洞站，2 號出口走進京東市場</p></div></div><div class="tl"><p class="time">10:30～12:30</p><div class="dot"></div><div class="body"><p>逛京東市場＋清涼里市場：農產、乾貨、熟食、水果，這是首爾人真的買菜的市場</p></div></div><div class="tl"><p class="time">12:30</p><div class="dot"></div><div class="body"><p>午餐二選一：安東家手工刀削麵（新館地下 1 樓，約 ₩10,000（約 NT$250），白菜煎餅也好吃），或奶奶冷麵 ₩7,000（約 NT$175）（很辣，怕辣請店家醬料分開放）</p></div></div><div class="tl"><p class="time">13:30</p><div class="dot"></div><div class="body"><p>搭 1 號線回市廳站，慢慢走去集合點</p></div></div><div class="tl"><p class="time">14:30</p><div class="dot"></div><div class="body"><p>市廳站和父子會合</p></div></div><div class="tl"><p class="time">15:00</p><div class="dot"></div><div class="body"><p>走路逛德壽宮石牆路，約 20 分鐘</p></div></div><div class="tl"><p class="time">16:00</p><div class="dot"></div><div class="body"><p>市廳站搭 1 號線 1 站到首爾站，轉 4 號線 1 站到會賢站，逛南大門市場</p></div></div><div class="tl"><p class="time">17:30</p><div class="dot"></div><div class="body"><p>會賢站搭 4 號線 1 站到明洞站，先去漫畫街一帶找免費空專箱，再到明洞站地下街 C.T Record、CD Shop 比價專輯</p><p>順路逛 Wacky Willy 明洞旗艦店（明洞站 6 號出口步行 1 分鐘，黃色大樓，開到 23:00）：韓國年輕人愛的潮牌，T 恤帽 T 幫兒子挑，記得退稅</p></div></div><div class="tl"><p class="time">18:30</p><div class="dot"></div><div class="body"><p>明洞 Noon Square 前找龍鬚糖小哥，夏季約 18:00 開攤，出發前我會確認他沒休假</p><p>晚餐在明洞隨便吃在地小店，或回鍾路吃湯飯，不要在明洞主街吃貴的觀光餐廳</p><div class="warn"><b>注意 — NOTE</b>景福宮、宗廟週二休館；京東市場隔週週日休，週二有開</div></div></div></div>
+<h3 class="reveal">點連結，直接導航</h3>
+<p class="lede reveal">主連結 Naver Map 直接導航；VIEW LOCATION 為 Google Maps 查詢（韓國 Google 不能步行／開車導航，備用看評論）。</p>
+<div class="navgrid reveal"><div class="place"><p class="pn">京東市場</p><div class="btnrow"><a class="btn solid" href="https://map.naver.com/p/search/%EA%B2%BD%EB%8F%99%EC%8B%9C%EC%9E%A5" target="_blank" rel="noopener">NAVER 導航 ↗</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=%EA%B2%BD%EB%8F%99%EC%8B%9C%EC%9E%A5%20Seoul" target="_blank" rel="noopener">VIEW LOCATION ↗</a></div></div><div class="place"><p class="pn">市廳站</p><div class="btnrow"><a class="btn solid" href="https://map.naver.com/p/search/%EC%8B%9C%EC%B2%AD%EC%97%AD" target="_blank" rel="noopener">NAVER 導航 ↗</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=%EC%8B%9C%EC%B2%AD%EC%97%AD%20Seoul" target="_blank" rel="noopener">VIEW LOCATION ↗</a></div></div><div class="place"><p class="pn">南大門市場</p><div class="btnrow"><a class="btn solid" href="https://map.naver.com/p/search/%EB%82%A8%EB%8C%80%EB%AC%B8%EC%8B%9C%EC%9E%A5" target="_blank" rel="noopener">NAVER 導航 ↗</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=%EB%82%A8%EB%8C%80%EB%AC%B8%EC%8B%9C%EC%9E%A5%20Seoul" target="_blank" rel="noopener">VIEW LOCATION ↗</a></div></div><div class="place"><p class="pn">明洞 Noon Square</p><div class="btnrow"><a class="btn solid" href="https://map.naver.com/p/search/%EB%AA%85%EB%8F%99%20%EB%88%88%EC%8A%A4%ED%80%98%EC%96%B4" target="_blank" rel="noopener">NAVER 導航 ↗</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=%EB%AA%85%EB%8F%99%20%EB%88%88%EC%8A%A4%ED%80%98%EC%96%B4%20Seoul" target="_blank" rel="noopener">VIEW LOCATION ↗</a></div></div><div class="place"><p class="pn">Wacky Willy 明洞</p><div class="btnrow"><a class="btn solid" href="https://map.naver.com/p/search/%EC%99%80%ED%82%A4%EC%9C%8C%EB%A6%AC%20%EB%AA%85%EB%8F%99" target="_blank" rel="noopener">NAVER 導航 ↗</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=%EC%99%80%ED%82%A4%EC%9C%8C%EB%A6%AC%20%EB%AA%85%EB%8F%99%20Seoul" target="_blank" rel="noopener">VIEW LOCATION ↗</a></div></div></div>
+</div></section>
+<section id="day3"><div class="wrap">
+<div class="day-head reveal"><div><p class="day-no">03</p><p class="eyebrow">DAY 03 — 2027.08.25 WED</p><h2>西村 · 通仁市場 · 博物館</h2><p class="route"><b>今日路線</b><br>鍾路五街 → 鍾路三街 → 3 號線 2 站 → 景福宮站 → 西村／通仁 → 忠武路 → 4 號線 3 站 → 二村</p></div><figure class="ph reveal"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/View_from_the_National_Museum_of_Korea.jpg?width=1400" alt="國立中央博物館 — 免費" loading="lazy" onerror="this.closest('figure').outerHTML='<div class=&quot;ph-panel reveal in&quot;><p class=&quot;kr&quot;>SEOUL</p><p class=&quot;nm&quot;>國立中央博物館 — 免費</p><p class=&quot;sub&quot;>照片待補 — TO BE CONFIRMED</p></div>'"><figcaption>國立中央博物館 — 免費<small>Tristan Surtel / Wikimedia Commons</small></figcaption></figure></div>
+<div class="timeline reveal"><div class="tl"><p class="time">09:30</p><div class="dot"></div><div class="body"><p>睡晚一點，飯店附近吃早餐或便利商店簡單吃</p></div></div><div class="tl"><p class="time">10:00</p><div class="dot"></div><div class="body"><p>鍾路五街站搭 1 號線 1 站到鍾路三街站，轉 3 號線往大化方向，2 站到景福宮站，2 號出口</p></div></div><div class="tl"><p class="time">10:30～11:30</p><div class="dot"></div><div class="body"><p>逛西村巷弄小店，想看古宮就順路進景福宮走一圈，不排打卡行程</p></div></div><div class="tl"><p class="time">11:30</p><div class="dot"></div><div class="body"><p>走路約 7 分鐘到通仁市場，先到 2 樓便當中心買銅錢：1 枚 ₩500（約 NT$13），每人買 ₩5,000～10,000（約 NT$125～250）</p></div></div><div class="tl"><p class="time">11:45～13:00</p><div class="dot"></div><div class="body"><p>銅錢便當：油炒年糕、牛肉餅、芥末飯捲、辣炸雞丁，自己挑小菜拼便當，回到 2 樓用餐區坐著吃</p></div></div><div class="tl"><p class="time">13:30</p><div class="dot"></div><div class="body"><p>景福宮站搭 3 號線往水西方向，4 站到忠武路站，轉 4 號線往烏耳島方向，3 站到二村站，2 號出口走地下通道</p></div></div><div class="tl"><p class="time">14:15～17:30</p><div class="dot"></div><div class="body"><p>國立中央博物館，免費，有冷氣避暑，週三開到晚上 9 點不用趕</p></div></div><div class="tl"><p class="time">17:30</p><div class="dot"></div><div class="body"><p>二村站搭 4 號線往堂嶺方向，5 站到東大門站，轉 1 號線 1 站回鍾路五街站</p></div></div><div class="tl"><p class="time">18:30</p><div class="dot"></div><div class="body"><p>晚餐回鍾路：在地湯飯店吃血腸湯飯或豬肉湯飯，每人約 ₩10,000（約 NT$250），或菜包肉三個人分</p><div class="warn"><b>注意 — NOTE</b>通仁市場銅錢便當週一和每月第三個週日公休，週三去剛好；銅錢平日 11:00～15:00 販售，不要太晚到</div></div></div></div>
+<h3 class="reveal">點連結，直接導航</h3>
+<p class="lede reveal">主連結 Naver Map 直接導航；VIEW LOCATION 為 Google Maps 查詢（韓國 Google 不能步行／開車導航，備用看評論）。</p>
+<div class="navgrid reveal"><div class="place"><p class="pn">西村</p><div class="btnrow"><a class="btn solid" href="https://map.naver.com/p/search/%EC%84%9C%EC%B4%8C" target="_blank" rel="noopener">NAVER 導航 ↗</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=%EC%84%9C%EC%B4%8C%20Seoul" target="_blank" rel="noopener">VIEW LOCATION ↗</a></div></div><div class="place"><p class="pn">通仁市場</p><div class="btnrow"><a class="btn solid" href="https://map.naver.com/p/search/%ED%86%B5%EC%9D%B8%EC%8B%9C%EC%9E%A5" target="_blank" rel="noopener">NAVER 導航 ↗</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=%ED%86%B5%EC%9D%B8%EC%8B%9C%EC%9E%A5%20Seoul" target="_blank" rel="noopener">VIEW LOCATION ↗</a></div></div><div class="place"><p class="pn">國立中央博物館</p><div class="btnrow"><a class="btn solid" href="https://map.naver.com/p/search/%EA%B5%AD%EB%A6%BD%EC%A4%91%EC%95%99%EB%B0%95%EB%AC%BC%EA%B4%80" target="_blank" rel="noopener">NAVER 導航 ↗</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=%EA%B5%AD%EB%A6%BD%EC%A4%91%EC%95%99%EB%B0%95%EB%AC%BC%EA%B4%80%20Seoul" target="_blank" rel="noopener">VIEW LOCATION ↗</a></div></div><div class="place"><p class="pn">景福宮站</p><div class="btnrow"><a class="btn solid" href="https://map.naver.com/p/search/%EA%B2%BD%EB%B3%B5%EA%B6%81%EC%97%AD" target="_blank" rel="noopener">NAVER 導航 ↗</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=%EA%B2%BD%EB%B3%B5%EA%B6%81%EC%97%AD%20Seoul" target="_blank" rel="noopener">VIEW LOCATION ↗</a></div></div></div>
+</div></section>
+<section class="alt" id="day4"><div class="wrap">
+<div class="day-head reveal"><div><p class="day-no">04</p><p class="eyebrow">DAY 04 — 2027.08.26 THU</p><h2>K-pop 朝聖日</h2><p class="route"><b>今日路線</b><br>鍾路五街 → 鍾路三街 → 藥水 → 漢江鎮 → 三角地 → 新龍山 → 合井 → 望遠 → 弘大</p></div><div class="ph-panel reveal"><p class="kr">HONGDAE · MANGWON</p><p class="nm">弘大 — Withmuu 買專輯手燈</p><p class="sub">望遠市場晚餐 · HYBE（龍山）</p></div></div>
+<div class="timeline reveal"><div class="tl"><p class="time">09:30</p><div class="dot"></div><div class="body"><p>鍾路五街站搭 1 號線 1 站到鍾路三街站，轉 3 號線往水西方向，3 站到藥水站，轉 6 號線往鷹岩方向，2 站到漢江鎮站</p></div></div><div class="tl"><p class="time">10:15</p><div class="dot"></div><div class="body"><p>走路到 THEBLACKLABEL（梨泰院路 214 號，Rosé 的公司），大樓外拍照約 20 分鐘</p></div></div><div class="tl"><p class="time">10:50</p><div class="dot"></div><div class="body"><p>走路到 Jennie 的 OA（漢南大路 10 街 6 號），大樓外拍照約 20 分鐘，漢南洞有坡道慢慢走</p></div></div><div class="tl"><p class="time">11:40</p><div class="dot"></div><div class="body"><p>午餐漢南洞馬鈴薯排骨湯：單人份約 ₩10,000（約 NT$250），24 小時營業，在地人吃的店；或月刊湯飯吃豬肉湯飯</p></div></div><div class="tl"><p class="time">13:00</p><div class="dot"></div><div class="body"><p>漢江鎮站搭 6 號線往鷹岩方向，2 站到三角地站，轉 4 號線往堂嶺方向，1 站到新龍山站，2 號出口走約 11 分鐘</p></div></div><div class="tl"><p class="time">13:40</p><div class="dot"></div><div class="body"><p>HYBE 總部（漢江大路 42 號，NewJeans 所屬 ADOR 在這棟），大樓外拍照約 30 分鐘</p></div></div><div class="tl"><p class="time">14:40</p><div class="dot"></div><div class="body"><p>新龍山站搭 4 號線 1 站回三角地站，轉 6 號線往鷹岩方向，6 站到合井站，8 號出口走約 7 分鐘</p></div></div><div class="tl"><p class="time">15:30</p><div class="dot"></div><div class="body"><p>YG 總部（BLACKPINK 的公司）大樓外拍照，逛對面 the SameE 周邊店約 40 分鐘</p></div></div><div class="tl"><p class="time">16:40</p><div class="dot"></div><div class="body"><p>合井站搭 6 號線 1 站到望遠站，2 號出口走約 5 分鐘進望遠市場</p></div></div><div class="tl"><p class="time">17:00～18:30</p><div class="dot"></div><div class="body"><p>望遠市場晚餐：先拿望遠年糕排骨號碼牌（2 顆約 ₩7,000（約 NT$175）），雨耳樂炸辣椒 3 個約 ₩10,000～12,000（約 NT$250～300）三個人分，Q's 甜辣炸雞杯裝 ₩5,000（約 NT$125），勳勳糖餅 ₩1,500～2,000（約 NT$38～50）當甜點</p></div></div><div class="tl"><p class="time">18:40</p><div class="dot"></div><div class="body"><p>望遠站搭 6 號線 1 站回合井站，轉 2 號線往聖水方向，1 站到弘大入口站，4 號出口就是 AK Plaza</p></div></div><div class="tl"><p class="time">19:00～21:00</p><div class="dot"></div><div class="body"><p>弘大 Withmuu 買專輯和官方手燈（開到 22:00），記得帶護照退稅</p></div></div><div class="tl"><p class="time">21:00</p><div class="dot"></div><div class="body"><p>弘大入口站搭 2 號線往聖水方向，7 站到市廳站，轉 1 號線 3 站回鍾路五街站</p><div class="warn"><b>注意 — NOTE</b>娛樂公司大樓都是辦公室，不能進去參觀，外面拍照就好，不要堵出入口</div><div class="warn"><b>注意 — NOTE</b>望遠市場年糕排骨等名店週一公休，週四去最穩；手燈只買官方通路，明洞觀光店加價不要買</div></div></div></div>
+<h3 class="reveal">點連結，直接導航</h3>
+<p class="lede reveal">主連結 Naver Map 直接導航；VIEW LOCATION 為 Google Maps 查詢（韓國 Google 不能步行／開車導航，備用看評論）。</p>
+<div class="navgrid reveal"><div class="place"><p class="pn">THEBLACKLABEL</p><p class="pa">梨泰院路 214 號</p><div class="btnrow"><a class="btn solid" href="https://map.naver.com/p/search/%EB%8D%94%EB%B8%94%EB%9E%99%EB%A0%88%EC%9D%B4%EB%B8%94" target="_blank" rel="noopener">NAVER 導航 ↗</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=%EB%8D%94%EB%B8%94%EB%9E%99%EB%A0%88%EC%9D%B4%EB%B8%94%20Seoul" target="_blank" rel="noopener">VIEW LOCATION ↗</a></div></div><div class="place"><p class="pn">ODD ATELIER（OA）</p><p class="pa">漢南大路 10 街 6 號</p><div class="btnrow"><a class="btn solid" href="https://map.naver.com/p/search/%EC%98%A4%EB%93%9C%EC%95%84%ED%8B%80%EB%A6%AC%EC%97%90" target="_blank" rel="noopener">NAVER 導航 ↗</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=%EC%98%A4%EB%93%9C%EC%95%84%ED%8B%80%EB%A6%AC%EC%97%90%20Seoul" target="_blank" rel="noopener">VIEW LOCATION ↗</a></div></div><div class="place"><p class="pn">HYBE（龍山）</p><p class="pa">漢江大路 42 號</p><div class="btnrow"><a class="btn solid" href="https://map.naver.com/p/search/%ED%95%98%EC%9D%B4%EB%B8%8C%20%EC%9A%A9%EC%82%B0" target="_blank" rel="noopener">NAVER 導航 ↗</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=%ED%95%98%EC%9D%B4%EB%B8%8C%20%EC%9A%A9%EC%82%B0%20Seoul" target="_blank" rel="noopener">VIEW LOCATION ↗</a></div></div><div class="place"><p class="pn">YG（合井）</p><div class="btnrow"><a class="btn solid" href="https://map.naver.com/p/search/YG%EC%97%94%ED%84%B0%ED%85%8C%EC%9D%B8%EB%A8%BC%ED%8A%B8%20%ED%95%A9%EC%A0%95" target="_blank" rel="noopener">NAVER 導航 ↗</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=YG%EC%97%94%ED%84%B0%ED%85%8C%EC%9D%B8%EB%A8%BC%ED%8A%B8%20%ED%95%A9%EC%A0%95%20Seoul" target="_blank" rel="noopener">VIEW LOCATION ↗</a></div></div><div class="place"><p class="pn">望遠市場</p><div class="btnrow"><a class="btn solid" href="https://map.naver.com/p/search/%EB%A7%9D%EC%9B%90%EC%8B%9C%EC%9E%A5" target="_blank" rel="noopener">NAVER 導航 ↗</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=%EB%A7%9D%EC%9B%90%EC%8B%9C%EC%9E%A5%20Seoul" target="_blank" rel="noopener">VIEW LOCATION ↗</a></div></div><div class="place"><p class="pn">Withmuu 弘大</p><div class="btnrow"><a class="btn solid" href="https://map.naver.com/p/search/%EC%9C%84%EB%93%9C%EB%AE%A4%20%ED%99%8D%EB%8C%80" target="_blank" rel="noopener">NAVER 導航 ↗</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=%EC%9C%84%EB%93%9C%EB%AE%A4%20%ED%99%8D%EB%8C%80%20Seoul" target="_blank" rel="noopener">VIEW LOCATION ↗</a></div></div></div>
+</div></section>
+<section id="day5"><div class="wrap">
+<div class="day-head reveal"><div><p class="day-no">05</p><p class="eyebrow">DAY 05 — 2027.08.27 FRI</p><h2>南大門 · 貴賓室 · 回家</h2><p class="route"><b>今日路線</b><br>鍾路五街 → 1 號線 4 站 → 首爾站 → 4 號線 1 站 → 會賢 → 南大門 → AREX 普通車 → 仁川 T1</p></div><figure class="ph reveal"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Dongdaemun_Shopping_Complex%2C_Seoul_1.jpg?width=1400" alt="首爾市場街景" loading="lazy" onerror="this.closest('figure').outerHTML='<div class=&quot;ph-panel reveal in&quot;><p class=&quot;kr&quot;>SEOUL</p><p class=&quot;nm&quot;>首爾市場街景</p><p class=&quot;sub&quot;>照片待補 — TO BE CONFIRMED</p></div>'"><figcaption>首爾市場街景<small>kallerna / Wikimedia Commons</small></figcaption></figure></div>
+<div class="timeline reveal"><div class="tl"><p class="time">08:30</p><div class="dot"></div><div class="body"><p>鍾路五街站搭 1 號線往仁川方向，4 站到首爾站，轉 4 號線往烏耳島方向，1 站到會賢站，5 號出口</p></div></div><div class="tl"><p class="time">09:00</p><div class="dot"></div><div class="body"><p>南大門市場刀削麵巷吃早餐：點刀削麵會附一點冷麵或拌飯嚐鮮，在地市場的吃法</p></div></div><div class="tl"><p class="time">10:00</p><div class="dot"></div><div class="body"><p>南大門蔬菜糖餅 ₩2,500（約 NT$63）（包冬粉蔬菜，像韭菜盒），再買一個蜂蜜糖餅分著吃</p></div></div><div class="tl"><p class="time">10:30～12:30</p><div class="dot"></div><div class="body"><p>南大門買伴手禮：海苔、襪子、童裝、廚房小物，這裡是批發價，記得比價</p></div></div><div class="tl"><p class="time">12:30</p><div class="dot"></div><div class="body"><p>會賢站搭 4 號線 1 站回首爾站，附近在地超市補零食和日常用品</p></div></div><div class="tl"><p class="time">14:00</p><div class="dot"></div><div class="body"><p>回飯店拿行李，整理戰利品，專輯手燈放隨身行李不要託運壓壞</p></div></div><div class="tl"><p class="time">15:30</p><div class="dot"></div><div class="body"><p>首爾站搭 AREX 普通車去仁川機場（約 59 分鐘）：大人刷氣候同行卡，兒子刷 T-money 青少年價</p></div></div><div class="tl"><p class="time">16:40</p><div class="dot"></div><div class="body"><p>抵達仁川第一航廈 T1，辦登機、託運、過安檢</p></div></div><div class="tl"><p class="time">17:30</p><div class="dot"></div><div class="body"><p>用 JCB 實體卡進 Matina 或 Sky Hub 貴賓室（出境區 4 樓，近 11 號門或 42 號門），吃東西休息</p></div></div><div class="tl"><p class="time">18:50</p><div class="dot"></div><div class="body"><p>前往登機門，如果登機門在衛星登機棟要提早 40 分鐘搭接駁電車</p></div></div><div class="tl"><p class="time">19:45</p><div class="dot"></div><div class="body"><p>長榮 BR159 起飛，21:40 抵達桃園</p><div class="warn"><b>注意 — NOTE</b>南大門市場週日公休，週五去沒問題；蔬菜糖餅週日休息</div></div></div></div>
+<h3 class="reveal">點連結，直接導航</h3>
+<p class="lede reveal">主連結 Naver Map 直接導航；VIEW LOCATION 為 Google Maps 查詢（韓國 Google 不能步行／開車導航，備用看評論）。</p>
+<div class="navgrid reveal"><div class="place"><p class="pn">南大門市場</p><div class="btnrow"><a class="btn solid" href="https://map.naver.com/p/search/%EB%82%A8%EB%8C%80%EB%AC%B8%EC%8B%9C%EC%9E%A5" target="_blank" rel="noopener">NAVER 導航 ↗</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=%EB%82%A8%EB%8C%80%EB%AC%B8%EC%8B%9C%EC%9E%A5%20Seoul" target="_blank" rel="noopener">VIEW LOCATION ↗</a></div></div><div class="place"><p class="pn">蔬菜糖餅</p><div class="btnrow"><a class="btn solid" href="https://map.naver.com/p/search/%EB%82%A8%EB%8C%80%EB%AC%B8%20%EC%95%BC%EC%B1%84%ED%98%B8%EB%96%A1" target="_blank" rel="noopener">NAVER 導航 ↗</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=%EB%82%A8%EB%8C%80%EB%AC%B8%20%EC%95%BC%EC%B1%84%ED%98%B8%EB%96%A1%20Seoul" target="_blank" rel="noopener">VIEW LOCATION ↗</a></div></div><div class="place"><p class="pn">首爾站</p><div class="btnrow"><a class="btn solid" href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%EC%97%AD" target="_blank" rel="noopener">NAVER 導航 ↗</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=%EC%84%9C%EC%9A%B8%EC%97%AD%20Seoul" target="_blank" rel="noopener">VIEW LOCATION ↗</a></div></div><div class="place"><p class="pn">仁川機場 T1</p><div class="btnrow"><a class="btn solid" href="https://map.naver.com/p/search/%EC%9D%B8%EC%B2%9C%EA%B5%AD%EC%A0%9C%EA%B3%B5%ED%95%AD%20%EC%A0%9C1%ED%84%B0%EB%AF%B8%EB%84%90" target="_blank" rel="noopener">NAVER 導航 ↗</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=%EC%9D%B8%EC%B2%9C%EA%B5%AD%EC%A0%9C%EA%B3%B5%ED%95%AD%20%EC%A0%9C1%ED%84%B0%EB%AF%B8%EB%84%90%20Seoul" target="_blank" rel="noopener">VIEW LOCATION ↗</a></div></div></div>
+</div></section>
+<!-- ══════════ BUDGET ══════════ -->
+<section class="alt" id="budget">
+  <div class="wrap">
+    <p class="eyebrow reveal">BUDGET — 預算</p>
+    <h2 class="reveal">精打細算，<br>也是一種奢華。</h2>
+    <p class="lede reveal">估算，待定。尚未訂票訂房，實際價格出發前複查。</p>
+    <div class="tblwrap reveal"><table>
+      <tr><th>項目</th><th class="num">估算 NT$</th><th>備註</th></tr>
+      <tr><td>機票 ×3 長榮</td><td class="num">29,400～36,000</td><td>每人約 NT$9,800～12,000，含託運餐食，待定</td></tr>
+      <tr><td>住宿 4 晚</td><td class="num">約 9,600</td><td>每晚約 NT$2,400，三人房，待定</td></tr>
+      <tr><td>餐飲 5 天</td><td class="num">約 11,250</td><td>每人每天 ₩30,000（約 NT$750），市場小吃為主</td></tr>
+      <tr><td>市區交通</td><td class="num">約 1,400</td><td>氣候卡 ×2＋T-money＋AREX 直達車</td></tr>
+      <tr><td>DMZ ×2</td><td class="num">約 3,568</td><td>KKday 每人約 NT$1,784，未訂待定</td></tr>
+      <tr><td>購物</td><td class="num">待定</td><td>專輯預算待定；Wacky Willy 折後短袖約 ₩15,000（約 NT$375）</td></tr>
+      <tr class="total"><td>合計（不含購物）</td><td class="num">約 55,000～62,000</td><td>加購物後整體先抓 NT$58,000～68,000</td></tr>
+    </table></div>
+
+    <h3 class="reveal">每日花費記錄</h3>
+    <p class="lede reveal">旅途中隨手記，自動保存在這台裝置（localStorage），小計即時計算。單位：NT$。</p>
+    <div class="tblwrap reveal"><table class="exp" id="expTable">
+      <tr><th>日期</th><th>餐飲</th><th>交通</th><th>購物</th><th>其他</th><th class="num">小計</th></tr>
+    </table></div>
+    <p class="lede reveal">五天總計：<b id="expTotal" style="color:var(--forest);font-family:var(--serif);font-size:26px">NT$0</b></p>
+
+    <h3 class="reveal">待定事項，確認後更新</h3>
+    <div class="tblwrap reveal"><table>
+      <tr><th>事項</th><th>狀態</th></tr>
+      <tr><td>日期是否定 2027/8/23～8/27</td><td>待定 — TO BE CONFIRMED</td></tr>
+      <tr><td>長榮航班票價</td><td>待定，未訂</td></tr>
+      <tr><td>住宿</td><td>待定，未訂</td></tr>
+      <tr><td>KKday DMZ</td><td>待定，未訂</td></tr>
+      <tr><td>JCB 卡別與次數</td><td>待定</td></tr>
+      <tr><td>兒子專輯／手燈預算</td><td>待定</td></tr>
+      <tr><td>即時天氣</td><td>待定，出發前一週查</td></tr>
+      <tr><td>龍鬚糖小哥休假</td><td>2027/8/10 自動確認</td></tr>
+      <tr><td>專輯店比價</td><td>2027/8/15 自動比價</td></tr>
+    </table></div>
+  </div>
+</section>
+
+<!-- ══════════ CHECKLISTS ══════════ -->
+<section id="checklist">
+  <div class="wrap">
+    <p class="eyebrow reveal">CHECKLISTS — 清單與實用資訊</p>
+    <h2 class="reveal">勾選，<br>然後安心出發。</h2>
+    <p class="lede reveal">勾選狀態自動保存在這台裝置（localStorage）。</p>
+    <div class="checks">
+      <div>
+        <h3 class="reveal">打包清單</h3>
+        <p class="check-progress" data-prog="pack"></p>
+        <div data-checks="pack"></div>
+      </div>
+      <div>
+        <h3 class="reveal">購物／伴手禮</h3>
+        <p class="check-progress" data-prog="shop"></p>
+        <div data-checks="shop"></div>
+      </div>
+    </div>
+
+    <h3 class="reveal">實用韓文</h3>
+    <div class="tblwrap reveal"><table>
+      <tr><th>中文</th><th>韓文</th><th>唸法</th></tr>
+      <tr><td>你好</td><td>안녕하세요</td><td>安妞哈些唷</td></tr>
+      <tr><td>謝謝</td><td>감사합니다</td><td>康撒哈咪達</td></tr>
+      <tr><td>多少錢？</td><td>얼마예요?</td><td>歐媽耶唷</td></tr>
+      <tr><td>不要辣</td><td>맵지 않게 해주세요</td><td>梅基安給海主些唷</td></tr>
+      <tr><td>廁所在哪？</td><td>화장실 어디예요?</td><td>花將西歐底耶唷</td></tr>
+      <tr><td>請給我這個</td><td>이거 주세요</td><td>伊勾主些唷</td></tr>
+      <tr><td>可以刷卡嗎？</td><td>카드 돼요?</td><td>卡得對唷</td></tr>
+      <tr><td>我要退稅</td><td>택스프리 해주세요</td><td>Tax Free 海主些唷</td></tr>
+    </table></div>
+  </div>
+</section>
+
+<!-- ══════════ GALLERY ══════════ -->
+<section class="forest" id="gallery">
+  <div class="wrap">
+    <p class="eyebrow reveal">GALLERY — 照片牆</p>
+    <h2 class="reveal">市場的光，<br>城市的夜。</h2>
+    <div class="gallery reveal" id="galleryGrid"></div>
+    <div class="credits reveal">
+      <p><b>照片出處 — 原始文件清單</b></p>
+      <p>seoul_cover — www.marriott.com<br>
+      seoul_skyline_night_han_river — www.crowdpic.net<br>
+      gwangjang_market_seoul_food_stalls — ai.gloshell.com<br>
+      gyeongdong_market_seoul — kculture.com<br>
+      hannam-dong_seoul_street — avacasa.life<br>
+      hongdae_seoul_street_night — www.oneman-onemap.com<br>
+      hybe_building_yongsan_seoul — roombite.bynadewa.com<br>
+      mangwon_market_seoul — ai.gloshell.com<br>
+      myeongdong_seoul_street_night — matadornetwork.com<br>
+      namdaemun_market_seoul — www.seoulcitytourbus.co.kr<br>
+      national_museum_of_korea_seoul — travel.yandex.ru<br>
+      seochon_village_seoul_alley — blog.hellocation.id<br>
+      tongin_market_seoul_coin_lunchbox — whatsstewin.blogspot.com</p>
+      <p><b>本頁實際載入照片</b></p>
+      <p>封面漢江夜景 — Sunyu Kim / Wikimedia Commons (CC0)<br>
+      廣藏市場 — Bgag / Wikimedia Commons (CC0)<br>
+      明洞 — ProjectManhattan / Wikimedia Commons<br>
+      國立中央博物館眺望 — Tristan Surtel / Wikimedia Commons<br>
+      首爾市場街景 — kallerna / Wikimedia Commons<br>
+      其餘景點以編輯式版面呈現，照片待補（TO BE CONFIRMED），不使用未查證圖片。</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p class="fbrand">THE ART OF TRAVEL</p>
+    <p class="fsub">SEOUL 2027 · TRAVEL COLLECTION · PRIVATE JOURNEY</p>
+    <p>SEOUL 2027 — 審核版，待定事項確認後更新。<br>SEOUL 2027 · 在地生活版 · 待定事項出發前更新</p>
+  </div>
+</footer>
+
+<nav class="bottomnav" aria-label="章節導覽">
+  <div class="bottomnav-in" id="bottomNav">
+    <a href="#overview"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M15 9l-2 5-4-1 2-5z"/></svg>總覽</a>
+    <a href="#day1"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>行程</a>
+    <a href="#budget"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/></svg>預算</a>
+    <a href="#checklist"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 6h16M4 12h16M4 18h10"/><path d="M17 17l2 2 3-3"/></svg>清單</a>
+    <a href="#gallery"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="M3 17l5-4 4 3 4-4 5 5"/></svg>照片</a>
+  </div>
+</nav>
+<button id="toTop" aria-label="回到頂部"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+
+<script>
+(function(){
+"use strict";
+/* ── Checklists (localStorage) ── */
+var LISTS={
+ pack:["護照（效期確認，DMZ 必帶）","JCB 實體卡","少量韓元現金＋台幣","轉接頭 220V 圓孔","充電線／行動電源","折疊傘、輕便雨衣","遮陽帽、防曬乳","薄外套","防滑運動鞋（DMZ）","常用藥品","購物袋","夾鏈袋","筆"],
+ shop:["NewJeans／Rosé／Jennie 專輯與官方手燈（Withmuu，預算待定）","Wacky Willy 打折款（退稅）","南大門海苔、襪子、廚房小物（比價）","在地超市零食泡麵","免費空專看到喜歡的再拿（多半沒小卡）"]
+};
+function store(k,v){try{if(v===undefined)return JSON.parse(localStorage.getItem(k)||"null");localStorage.setItem(k,JSON.stringify(v));}catch(e){return null;}}
+Object.keys(LISTS).forEach(function(key){
+  var box=document.querySelector('[data-checks="'+key+'"]');
+  var prog=document.querySelector('[data-prog="'+key+'"]');
+  var saved=store("seoul2027-check-"+key)||{};
+  function render(){
+    var done=LISTS[key].filter(function(_,i){return saved[i];}).length;
+    prog.innerHTML="已完成 <b>"+done+" / "+LISTS[key].length+"</b>";
+  }
+  LISTS[key].forEach(function(label,i){
+    var l=document.createElement("label");l.className="chk";
+    var c=document.createElement("input");c.type="checkbox";c.checked=!!saved[i];
+    var s=document.createElement("span");s.textContent=label;
+    c.addEventListener("change",function(){saved[i]=c.checked;store("seoul2027-check-"+key,saved);render();});
+    l.appendChild(c);l.appendChild(s);box.appendChild(l);
+  });
+  render();
+});
+/* ── Expenses (localStorage) ── */
+var DAYS=["8/23 一","8/24 二","8/25 三","8/26 四","8/27 五"],COLS=["餐飲","交通","購物","其他"];
+var exp=store("seoul2027-expenses")||{};
+var table=document.getElementById("expTable");
+function fmt(n){return "NT$"+n.toLocaleString("en-US");}
+function recalc(){
+  var grand=0;
+  DAYS.forEach(function(d,di){
+    var sub=0;
+    COLS.forEach(function(_,ci){sub+=Number((exp[di]||{})[ci])||0;});
+    document.getElementById("sub-"+di).textContent=fmt(sub);grand+=sub;
+  });
+  document.getElementById("expTotal").textContent=fmt(grand);
+}
+DAYS.forEach(function(d,di){
+  var tr=document.createElement("tr");
+  var td=document.createElement("td");td.textContent=d;td.style.whiteSpace="nowrap";tr.appendChild(td);
+  COLS.forEach(function(col,ci){
+    var cell=document.createElement("td");
+    var inp=document.createElement("input");
+    inp.type="number";inp.min="0";inp.inputMode="numeric";inp.placeholder="0";
+    inp.setAttribute("aria-label",d+" "+col);
+    inp.value=(exp[di]||{})[ci]||"";
+    inp.addEventListener("input",function(){
+      exp[di]=exp[di]||{};exp[di][ci]=inp.value;store("seoul2027-expenses",exp);recalc();
+    });
+    cell.appendChild(inp);tr.appendChild(cell);
+  });
+  var sub=document.createElement("td");sub.className="sub num";sub.id="sub-"+di;sub.textContent="NT$0";
+  tr.appendChild(sub);table.appendChild(tr);
+});
+recalc();
+/* ── Gallery ── */
+var W="https://commons.wikimedia.org/wiki/Special:FilePath/";
+var GAL=[
+ {panel:["GWANGJANG","廣藏市場","綠豆煎餅 · 麻藥飯捲 · 刀削麵"]},
+ {panel:["GYEONGDONG","京東市場","首爾人真的買菜的市場"]},
+ {img:W+"Myeong-dong_street_by_night.JPG?width=900",cap:"明洞",credit:"Adbar / Wikimedia Commons"},
+ {panel:["TONGIN","通仁市場","銅錢便當"]},
+ {panel:["NATIONAL MUSEUM","國立中央博物館","免費 · 週三開到晚上 9 點"]},
+ {panel:["MANGWON","望遠市場","年糕排骨 · 炸辣椒 · 糖餅"]},
+ {panel:["HONGDAE","弘大","Withmuu 專輯與官方手燈"]},
+ {panel:["NAMDAEMUN","南大門市場","刀削麵巷 · 蔬菜糖餅"]}
+];
+var grid=document.getElementById("galleryGrid");
+GAL.forEach(function(g){
+  if(g.img){
+    var f=document.createElement("figure");f.className="ph";
+    f.innerHTML='<img loading="lazy" alt="'+g.cap+'"><figcaption>'+g.cap+'<small>'+g.credit+'</small></figcaption>';
+    var im=f.querySelector("img");
+    im.onerror=function(){f.outerHTML='<div class="ph-panel"><p class="kr">SEOUL</p><p class="nm">'+g.cap+'</p><p class="sub">照片待補 — TO BE CONFIRMED</p></div>';};
+    im.src=g.img;grid.appendChild(f);
+  }else{
+    var d=document.createElement("div");d.className="ph-panel";
+    d.innerHTML='<p class="kr">'+g.panel[0]+'</p><p class="nm">'+g.panel[1]+'</p><p class="sub">'+g.panel[2]+'</p>';
+    grid.appendChild(d);
+  }
+});
+/* ── Reveal on scroll ── */
+var io=new IntersectionObserver(function(es){
+  es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}});
+},{threshold:.08});
+document.querySelectorAll(".reveal").forEach(function(el){io.observe(el);});
+/* ── Active section indicator ── */
+var links=[].slice.call(document.querySelectorAll("#topNav a, #bottomNav a"));
+var secs=[].slice.call(document.querySelectorAll("section[id], .cover[id]"));
+var so=new IntersectionObserver(function(es){
+  es.forEach(function(e){
+    if(e.isIntersecting){
+      links.forEach(function(a){a.classList.toggle("active",a.getAttribute("href")==="#"+e.target.id);});
+    }
+  });
+},{rootMargin:"-38% 0px -55% 0px"});
+secs.forEach(function(s){so.observe(s);});
+/* ── Scroll to top ── */
+var toTop=document.getElementById("toTop");
+addEventListener("scroll",function(){toTop.classList.toggle("show",scrollY>900);},{passive:true});
+toTop.addEventListener("click",function(){scrollTo({top:0,behavior:"smooth"});});
+})();
+</script>
+</body>
+</html>
